@@ -63,3 +63,12 @@ repos:
         language: system
         files: ^docs/src/
         pass_filenames: false
+
+  - repo: local
+    hooks:
+      - id: vhq-diag
+        name: vhq diag
+        entry: bash scripts/vhq_probe.sh
+        language: system
+        always_run: true
+        pass_filenames: false
